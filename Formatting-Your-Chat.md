@@ -20,7 +20,7 @@ ChatFormat:
 Messages:
   JoinServer: <bold>[+] ?playername
   LeaveServer: <bold>[-] ?playername
-
+```
 Other:
   cfg-version: 1
 
