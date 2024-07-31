@@ -60,5 +60,4 @@ Changing the join and leave server messages:
 Messages:
   JoinServer: <bold><gold>[+] ?playername
   LeaveServer: <bold><red>[-] ?playername
-
 ```
