@@ -28,7 +28,7 @@ Other:
 * ?playermessage: This placeholder will be replaced with the chat message sent by the player.
 * Use <reset> to revert to default styles and apply new ones.
 
-
+```
 - <black>: Black
 - <dark_blue>: Dark Blue
 - <dark_green>: Dark Green
@@ -47,7 +47,7 @@ Other:
 - <white>: White
 - <bold>: Bold Text
 - <reset>: Reset Style
-
+```
 # Examples
 
 Changing the chat message for the "default" rank:
