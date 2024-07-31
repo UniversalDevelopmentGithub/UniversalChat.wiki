@@ -1,5 +1,3 @@
-# Customizing Your Chat Format
-
 To customize your chat format in the UniversalChat plugin, follow the instructions below. This guide will help you modify the chat appearance according to your preferences using the provided color codes.
 
 ## Accessing the Chat Design File
@@ -28,6 +26,7 @@ Other:
 * ?playermessage: This placeholder will be replaced with the chat message sent by the player.
 * Use <reset> to revert to default styles and apply new ones.
 
+# Usable Colours
 ```
 - <black>: Black
 - <dark_blue>: Dark Blue
