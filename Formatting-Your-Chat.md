@@ -20,10 +20,10 @@ ChatFormat:
 Messages:
   JoinServer: <bold>[+] ?playername
   LeaveServer: <bold>[-] ?playername
-```
+
 Other:
   cfg-version: 1
-
+```
 * ?playername: This placeholder will be replaced with the player's actual name.
 * ?playermessage: This placeholder will be replaced with the chat message sent by the player.
 * Use <reset> to revert to default styles and apply new ones.
