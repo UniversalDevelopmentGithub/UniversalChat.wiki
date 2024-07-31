@@ -1,6 +1,5 @@
-# Default Configuration Files
-
 ChatDesign.yml
+
 ```
 ChatFormat:
   default: <bold>[PLAYER] ?playername >> <reset><white>?playermessage
