@@ -29,7 +29,7 @@ Other:
     - `"en"` stands for English
     - `"es"` stands for Spanish
     - `"fr"` stands for French
-  - The system will only translate content into these specified languages.
+  - The plugin will only translate content into these specified languages that you allow.
 
 ## Other Section
 
