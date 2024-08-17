@@ -17,7 +17,7 @@ Other:
 # Configuration File Explanation
 
 ## Comments
-- **Lines starting with `#`**: These are comments. They are meant for human readers and provide additional context or instructions. Comments are not processed by the program. For example, the comment in this file includes a URL to find ISO 639 language codes.
+- **Lines starting with `#`**: These are comments. They are meant for human readers and provide additional context or instructions. Comments are not processed by the plugin. For example, the comment in this file includes a URL to find ISO 639 language codes.
 
 ## Translation Section
 
