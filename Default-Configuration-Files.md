@@ -24,5 +24,5 @@ Translation:
   allowedLanguages: ["en", "es", "fr", "de", "it", "nl", "ru", "zh", "ja", "ko", "pt", "ar", "hi", "bn", "ur", "tr", "vi", "pl", "uk", "ro", "hu", "cs","el", "he", "sv", "no", "da", "fi", "th", "id", "ms"]
 
 Other:
-  cfg-version: 1
+  cfg-version: 2
 ```
