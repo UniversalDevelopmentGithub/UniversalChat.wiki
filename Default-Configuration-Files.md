@@ -26,3 +26,9 @@ Translation:
 Other:
   cfg-version: 2
 ```
+
+ChatProfanityFilter.yml
+```
+Enabled: True
+Message: your message contains profanity!
+```
