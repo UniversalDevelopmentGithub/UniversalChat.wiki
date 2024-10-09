@@ -12,7 +12,7 @@ UniversalChat is now added to the project.
 
 ## Translating Messages:
 
-The `UniversalChatAPI` class provides functionality for translating messages into different languages using an external translation service. (More coming soon!)
+The `UniversalChatAPI` class provides functionality for translating messages into different languages using our API. (More features coming soon!)
 
 ### Key Features
 
