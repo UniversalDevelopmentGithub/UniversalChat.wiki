@@ -29,5 +29,5 @@ fun makeTranslation(message: String, language: String): String?
 
 ### Example
 ```kotlin
-MakeTranslation("Hello!", "nl") // Translated "Hello" to dutch and returns the translated message
+MakeTranslation("Hello!", "nl") // Translates "Hello" to dutch and returns the translated message
 ```
