@@ -22,6 +22,10 @@ The `UniversalChatAPI` class provides functionality for translating messages int
 - **Error Handling:** If any exceptions occur during the process, it logs a warning message.
 
 ### Method 
+Import the function:
+```kotlin
+import org.UniversalDevelopment.universalChat.UniversalChatAPI.Companion.makeTranslation
+```
 
 ```kotlin
 fun makeTranslation(message: String, language: String): String?
