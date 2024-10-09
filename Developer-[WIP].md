@@ -35,3 +35,6 @@ fun makeTranslation(message: String, language: String): String?
 ```kotlin
 MakeTranslation("Hello!", "nl") // Translates "Hello" to dutch and returns the translated message
 ```
+
+### Full Example:
+[Click Here](https://github.com/UniversalDevelopmentGithub/UniversalChat/blob/main/DeveloperExample.kt)
